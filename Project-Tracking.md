@@ -3,6 +3,6 @@
 
 ## CDNs for Project Libraries
 
-  `<script src="https://code.jquery.com/jquery-3.`
-  `.1.js" integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm`
-  `uH60=" crossorigin="anonymous"></sc```ript>`
+  `<script src="https://code.jquery.com/jquery-3.
+  .1.js" integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm
+  uH60=" crossorigin="anonymous"></script>`
