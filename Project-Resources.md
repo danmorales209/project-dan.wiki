@@ -8,6 +8,10 @@ jQuery:
   crossorigin="anonymous"></script>`
 
 ## API Documentation
-[Food2Fork](https://www.food2fork.com/about/api)
-
 [Edamam](https://developer.edamam.com/edamam-docs-recipe-api)
+
+[Zomato](https://developers.zomato.com/documentation#!/restaurant/search)
+
+[HTML Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)
+## Other Resources
+[Haversine formula - used to determine the lenght of an arc on a sphere](https://en.wikipedia.org/wiki/Haversine_formula)
