@@ -15,3 +15,5 @@ jQuery:
 [HTML Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)
 ## Other Resources
 [Haversine formula - used to determine the lenght of an arc on a sphere](https://en.wikipedia.org/wiki/Haversine_formula)
+
+[Animate.css](https://daneden.github.io/animate.css/)
