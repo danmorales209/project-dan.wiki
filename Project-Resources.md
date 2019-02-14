@@ -17,3 +17,5 @@ jQuery:
 [Haversine formula - used to determine the lenght of an arc on a sphere](https://en.wikipedia.org/wiki/Haversine_formula)
 
 [Animate.css](https://daneden.github.io/animate.css/)
+
+[Firebase Authentication](https://firebase.google.com/docs/auth/)
